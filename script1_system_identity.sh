@@ -5,7 +5,7 @@
 # Course: Open Source Software
 
 # Variables
-STUDENT_NAME=""
+STUDENT_NAME="Tushar Kalyani"
 SOFTWARE_CHOICE="Python"
 
 # System information
